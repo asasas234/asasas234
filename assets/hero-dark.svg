@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101219"/>
+      <stop offset="100%" stop-color="#090A0F"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="120" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6408F6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9554F3" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#CB51FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#CB51FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="74" x2="0" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C8CEDE"/>
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6408F6"/>
+      <stop offset="100%" stop-color="#CB51FF"/>
+    </linearGradient>
+    <linearGradient id="brandVert" x1="0" y1="88" x2="0" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CB51FF"/>
+      <stop offset="50%" stop-color="#9554F3"/>
+      <stop offset="100%" stop-color="#6408F6"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 40) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#6408F6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6408F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 255) rotate(-20) scale(280 180)">
+      <stop offset="0%" stop-color="#CB51FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#CB51FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="270" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes pulseRing {
+      0% { opacity: 0.55; transform: scale(1); }
+      100% { opacity: 0; transform: scale(2.2); }
+    }
+    @keyframes waveA {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.72; }
+      50% { transform: scaleY(1.05); opacity: 1; }
+    }
+    @keyframes waveB {
+      0%, 100% { transform: scaleY(0.95); opacity: 0.96; }
+      50% { transform: scaleY(0.38); opacity: 0.65; }
+    }
+    @keyframes waveC {
+      0%, 100% { transform: scaleY(0.62); opacity: 0.84; }
+      40% { transform: scaleY(1.1); opacity: 1; }
+      75% { transform: scaleY(0.42); opacity: 0.7; }
+    }
+    .dot-core { animation: pulseDot 2.4s ease-in-out infinite; transform-origin: 54px 44px; }
+    .dot-ring { animation: pulseRing 2.4s cubic-bezier(0.22,1,0.36,1) infinite; transform-origin: 54px 44px; }
+    .wb-1 { animation: waveA 1.7s ease-in-out infinite; }
+    .wb-2 { animation: waveB 2.0s ease-in-out infinite; }
+    .wb-3 { animation: waveC 1.55s ease-in-out infinite; }
+    .wb-4 { animation: waveA 2.2s ease-in-out infinite; }
+    .wb-5 { animation: waveB 1.65s ease-in-out infinite; }
+    .wb-6 { animation: waveC 1.95s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="878" height="270" rx="16" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="878" height="270" fill="url(#dotGrid)"/>
+    <rect x="1" y="1" width="878" height="270" fill="url(#glow1)"/>
+    <rect x="1" y="1" width="878" height="270" fill="url(#glow2)"/>
+    <!-- Top specular highlight -->
+    <rect x="120" y="1" width="640" height="1.5" fill="url(#topSheen)"/>
+
+    <!-- Left narrative column -->
+    <!-- Status Pill -->
+    <rect x="40" y="32" width="236" height="24" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <circle class="dot-ring" cx="54" cy="44" r="3.5" fill="#22C55E"/>
+    <circle class="dot-core" cx="54" cy="44" r="3.5" fill="#22C55E"/>
+    <text x="66" y="48" class="mono" font-size="10.2" font-weight="500" letter-spacing="0.7" fill="#A1A7B8">BUILDING IN PUBLIC · AI AUDIO</text>
+
+    <!-- Main Title -->
+    <text x="40" y="108" class="sans" font-size="42" font-weight="700" letter-spacing="-1.2" fill="url(#titleGrad)">lizhibo</text>
+    <text x="184" y="106" class="mono" font-size="15" font-weight="500" fill="#686F82">@asasas234</text>
+
+    <!-- Role subtitle -->
+    <text x="40" y="140" class="sans" font-size="16.5" font-weight="600" letter-spacing="-0.2" fill="#C58BFF">Indie Builder · Full-Stack &amp; AI Audio Engineer</text>
+
+    <!-- Bio copy -->
+    <text x="40" y="168" class="sans" font-size="13.6" font-weight="400" fill="#A1A7B8">Crafting real-time AI media tools, browser extensions, and resilient systems.</text>
+
+    <!-- Divider line -->
+    <line x1="40" y1="196" x2="528" y2="196" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+    <!-- Minimal KPI row -->
+    <g transform="translate(40, 214)">
+      <text x="0" y="14" class="sans" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#F5F6FA">3,980+</text>
+      <text x="0" y="31" class="mono" font-size="10.5" fill="#686F82">COMMITS / YEAR</text>
+
+      <line x1="130" y1="2" x2="130" y2="32" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <text x="154" y="14" class="sans" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#F5F6FA">74</text>
+      <text x="154" y="31" class="mono" font-size="10.5" fill="#686F82">DUBBING LANGUAGES</text>
+
+      <line x1="316" y1="2" x2="316" y2="32" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <text x="340" y="14" class="sans" font-size="18" font-weight="700" letter-spacing="-0.4" fill="#F5F6FA">160+</text>
+      <text x="340" y="31" class="mono" font-size="10.5" fill="#686F82">VIDEO PLATFORMS</text>
+    </g>
+
+    <!-- Right-hand AI Audio Engine Preview Panel (aligned x=572) -->
+    <rect x="572" y="34" width="268" height="204" rx="14" fill="#12141E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <!-- Panel header -->
+    <circle cx="590" cy="54" r="3.5" fill="#686F82" fill-opacity="0.45"/>
+    <circle cx="602" cy="54" r="3.5" fill="#686F82" fill-opacity="0.45"/>
+    <circle cx="614" cy="54" r="3.5" fill="#686F82" fill-opacity="0.45"/>
+    <text x="824" y="57" text-anchor="end" class="mono" font-size="10" font-weight="600" letter-spacing="0.6" fill="#C58BFF">NEURAL DUBBING</text>
+    <line x1="573" y1="70" x2="839" y2="70" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+    <!-- Center waveform area -->
+    <line x1="590" y1="128" x2="822" y2="128" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="2 4"/>
+    <g>
+      <rect class="wb wb-1" x="598" y="119" width="5.6" height="18" rx="2.8" fill="url(#brandVert)" style="transform-origin:600.8px 128px;animation-delay:-0.00s;" />
+      <rect class="wb wb-2" x="610.6" y="111" width="5.6" height="34" rx="2.8" fill="url(#brandVert)" style="transform-origin:613.4px 128px;animation-delay:-0.11s;" />
+      <rect class="wb wb-3" x="623.2" y="102" width="5.6" height="52" rx="2.8" fill="url(#brandVert)" style="transform-origin:626.0px 128px;animation-delay:-0.22s;" />
+      <rect class="wb wb-4" x="635.8" y="114" width="5.6" height="28" rx="2.8" fill="url(#brandVert)" style="transform-origin:638.6px 128px;animation-delay:-0.33s;" />
+      <rect class="wb wb-5" x="648.4" y="96" width="5.6" height="64" rx="2.8" fill="url(#brandVert)" style="transform-origin:651.2px 128px;animation-delay:-0.44s;" />
+      <rect class="wb wb-6" x="661" y="105" width="5.6" height="46" rx="2.8" fill="url(#brandVert)" style="transform-origin:663.8px 128px;animation-delay:-0.55s;" />
+      <rect class="wb wb-1" x="673.6" y="91" width="5.6" height="74" rx="2.8" fill="url(#brandVert)" style="transform-origin:676.4px 128px;animation-delay:-0.66s;" />
+      <rect class="wb wb-2" x="686.2" y="109" width="5.6" height="38" rx="2.8" fill="url(#brandVert)" style="transform-origin:689.0px 128px;animation-delay:-0.77s;" />
+      <rect class="wb wb-3" x="698.8" y="94" width="5.6" height="68" rx="2.8" fill="url(#brandVert)" style="transform-origin:701.6px 128px;animation-delay:-0.88s;" />
+      <rect class="wb wb-4" x="711.4" y="100" width="5.6" height="56" rx="2.8" fill="url(#brandVert)" style="transform-origin:714.2px 128px;animation-delay:-0.99s;" />
+      <rect class="wb wb-5" x="724" y="90" width="5.6" height="76" rx="2.8" fill="url(#brandVert)" style="transform-origin:726.8px 128px;animation-delay:-1.10s;" />
+      <rect class="wb wb-6" x="736.6" y="107" width="5.6" height="42" rx="2.8" fill="url(#brandVert)" style="transform-origin:739.4px 128px;animation-delay:-1.21s;" />
+      <rect class="wb wb-1" x="749.2" y="97" width="5.6" height="62" rx="2.8" fill="url(#brandVert)" style="transform-origin:752.0px 128px;animation-delay:-1.32s;" />
+      <rect class="wb wb-2" x="761.8" y="113" width="5.6" height="30" rx="2.8" fill="url(#brandVert)" style="transform-origin:764.6px 128px;animation-delay:-1.43s;" />
+      <rect class="wb wb-3" x="774.4" y="103" width="5.6" height="50" rx="2.8" fill="url(#brandVert)" style="transform-origin:777.2px 128px;animation-delay:-1.54s;" />
+      <rect class="wb wb-4" x="787" y="110" width="5.6" height="36" rx="2.8" fill="url(#brandVert)" style="transform-origin:789.8px 128px;animation-delay:-1.65s;" />
+      <rect class="wb wb-5" x="799.6" y="117" width="5.6" height="22" rx="2.8" fill="url(#brandVert)" style="transform-origin:802.4px 128px;animation-delay:-1.76s;" />
+      <rect class="wb wb-6" x="812.2" y="120" width="5.6" height="16" rx="2.8" fill="url(#brandVert)" style="transform-origin:815.0px 128px;animation-delay:-1.87s;" />
+    </g>
+
+    <!-- Bottom bilingual subtitle preview bar -->
+    <rect x="586" y="176" width="240" height="46" rx="9" fill="#090A10" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <text x="598" y="194" class="mono" font-size="9.2" fill="#8B92A6">SOURCE · AUTO-DETECT</text>
+    <rect x="763" y="184" width="53" height="15" rx="7.5" fill="rgba(34,197,94,0.12)" stroke="rgba(34,197,94,0.32)" stroke-width="0.8"/>
+    <text x="789.5" y="194.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#86EFAC">SYNCED</text>
+    <text x="598" y="212" class="sans" font-size="11.4" font-weight="600" fill="#F5F6FA">Every video, in your language.</text>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="878" height="270" rx="16" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+</svg>

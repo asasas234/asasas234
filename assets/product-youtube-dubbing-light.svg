@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" fill="none">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="0" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8F9FC"/>
+    </linearGradient>
+    <linearGradient id="pBrand" x1="40" y1="30" x2="92" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6408F6"/>
+      <stop offset="100%" stop-color="#CB51FF"/>
+    </linearGradient>
+    <linearGradient id="brandVert2" x1="0" y1="163" x2="0" y2="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CB51FF"/>
+      <stop offset="100%" stop-color="#6408F6"/>
+    </linearGradient>
+    <linearGradient id="pTopLine" x1="60" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6408F6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9554F3" stop-opacity="0.7"/>
+      <stop offset="70%" stop-color="#CB51FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#CB51FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 50) rotate(25) scale(340 190)">
+      <stop offset="0%" stop-color="#6408F6" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#6408F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="playerGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 98) scale(130 70)">
+      <stop offset="0%" stop-color="#9554F3" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#9554F3" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="pClip">
+      <rect x="1" y="1" width="878" height="230" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes mbAnim {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.75; }
+      50% { transform: scaleY(1.08); opacity: 1; }
+    }
+    .mb-1 { animation: mbAnim 1.4s ease-in-out infinite; }
+    .mb-2 { animation: mbAnim 1.75s ease-in-out infinite; }
+    .mb-3 { animation: mbAnim 1.25s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#pClip)">
+    <rect x="1" y="1" width="878" height="230" rx="16" fill="url(#pBg)"/>
+    <rect x="1" y="1" width="878" height="230" fill="url(#pGlow)"/>
+    <rect x="60" y="1" width="480" height="1.5" fill="url(#pTopLine)"/>
+
+    <!-- App Icon (YouTube Dubbing rounded gradient square + play triangle) -->
+    <rect x="40" y="30" width="52" height="52" rx="14" fill="url(#pBrand)"/>
+    <rect x="40.75" y="30.75" width="50.5" height="50.5" rx="13.25" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+    <path d="M61 46.8C61 45.4 62.55 44.55 63.72 45.3L74.4 52.1C75.48 52.78 75.48 54.36 74.4 55.04L63.72 61.84C62.55 62.59 61 61.74 61 60.34V46.8Z" fill="#FFFFFF"/>
+
+    <!-- Eyebrow + LIVE badge -->
+    <text x="108" y="47" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#7621F5">FEATURED PRODUCT</text>
+    <rect x="242" y="35" width="46" height="17" rx="8.5" fill="rgba(22,163,74,0.09)" stroke="rgba(22,163,74,0.28)" stroke-width="0.8"/>
+    <circle cx="253" cy="43.5" r="2.6" fill="#16A34A"/>
+    <text x="260" y="47" class="mono" font-size="9" font-weight="600" fill="#15803D">LIVE</text>
+
+    <!-- Product Name -->
+    <text x="108" y="76" class="sans" font-size="24" font-weight="700" letter-spacing="-0.6" fill="#0F111A">YouTube Dubbing</text>
+
+    <!-- Description (clean 2 lines, generous breathing room from right player) -->
+    <text x="40" y="110" class="sans" font-size="13.8" font-weight="400" fill="#4B5266">Real-time AI video translation &amp; voice dubbing for YouTube,</text>
+    <text x="40" y="130" class="sans" font-size="13.8" font-weight="400" fill="#4B5266">160+ video sites, arbitrary web players, and local files.</text>
+
+    <!-- Feature chips -->
+    <g>
+      <rect x="40" y="146" width="106" height="25" rx="12.5" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="93" y="162.5" text-anchor="middle" class="sans" font-size="11.2" font-weight="500" fill="#2A2F42">74 Languages</text>
+      <rect x="154" y="146" width="132" height="25" rx="12.5" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="220" y="162.5" text-anchor="middle" class="sans" font-size="11.2" font-weight="500" fill="#2A2F42">160+ Video Sites</text>
+      <rect x="294" y="146" width="152" height="25" rx="12.5" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="370" y="162.5" text-anchor="middle" class="sans" font-size="11.2" font-weight="500" fill="#2A2F42">Bilingual Subtitles</text>
+      <rect x="40" y="179" width="152" height="25" rx="12.5" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="116" y="195.5" text-anchor="middle" class="sans" font-size="11.2" font-weight="500" fill="#2A2F42">AI Summary &amp; Editor</text>
+      <rect x="200" y="179" width="192" height="25" rx="12.5" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="296" y="195.5" text-anchor="middle" class="sans" font-size="11.2" font-weight="500" fill="#2A2F42">Chrome · Firefox · Safari</text>
+    </g>
+
+    <!-- CTA Pill top right -->
+    <rect x="656" y="30" width="184" height="30" rx="15" fill="rgba(100,8,246,0.08)" stroke="rgba(100,8,246,0.32)" stroke-width="1"/>
+    <text x="748" y="49" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#5B0AE0">youtube-dubbing.com ↗</text>
+
+    <!-- Right-hand mini player preview (aligned x=572) -->
+    <rect x="572" y="82" width="268" height="120" rx="12" fill="#12131C" stroke="#E5E7F0" stroke-width="1"/>
+    <rect x="572" y="82" width="268" height="120" rx="12" fill="url(#playerGlow)"/>
+
+    <!-- Mini video stage content -->
+    <rect x="586" y="94" width="66" height="17" rx="8.5" fill="rgba(34,197,94,0.16)" stroke="rgba(34,197,94,0.4)" stroke-width="0.8"/>
+    <circle cx="596" cy="102.5" r="2.5" fill="#22C55E"/>
+    <text x="603" y="106" class="mono" font-size="8.5" font-weight="600" fill="#86EFAC">DUB ON</text>
+    <text x="826" y="106" text-anchor="end" class="mono" font-size="9" fill="#8E95AA">HD · 1.0x</text>
+
+    <!-- Bilingual subtitle overlay inside player -->
+    <rect x="596" y="120" width="220" height="36" rx="7" fill="rgba(10,11,18,0.78)" stroke="rgba(255,255,255,0.10)" stroke-width="0.8"/>
+    <text x="706" y="135" text-anchor="middle" class="sans" font-size="10.5" font-weight="600" fill="#FFFFFF">Every video, in your language.</text>
+    <text x="706" y="148.5" text-anchor="middle" class="mono" font-size="8.8" fill="#9CA3BA">Original + Translated Bilingual Cue</text>
+
+    <!-- Progress track & live dubbing mini-waveform -->
+    <rect x="586" y="172" width="176" height="4" rx="2" fill="rgba(255,255,255,0.14)"/>
+    <rect x="586" y="172" width="112" height="4" rx="2" fill="url(#pBrand)"/>
+    <circle cx="698" cy="174" r="4.5" fill="#FFFFFF"/>
+    <g>
+      <rect class="mb mb-1" x="774" y="169" width="3.5" height="10" rx="1.75" fill="url(#brandVert2)" style="transform-origin:775.75px 174px;animation-delay:-0.00s;"/>
+      <rect class="mb mb-2" x="781" y="165" width="3.5" height="18" rx="1.75" fill="url(#brandVert2)" style="transform-origin:782.75px 174px;animation-delay:-0.14s;"/>
+      <rect class="mb mb-3" x="788" y="168" width="3.5" height="13" rx="1.75" fill="url(#brandVert2)" style="transform-origin:789.75px 174px;animation-delay:-0.28s;"/>
+      <rect class="mb mb-1" x="795" y="164" width="3.5" height="20" rx="1.75" fill="url(#brandVert2)" style="transform-origin:796.75px 174px;animation-delay:-0.42s;"/>
+      <rect class="mb mb-2" x="802" y="169" width="3.5" height="11" rx="1.75" fill="url(#brandVert2)" style="transform-origin:803.75px 174px;animation-delay:-0.56s;"/>
+      <rect class="mb mb-3" x="809" y="166" width="3.5" height="16" rx="1.75" fill="url(#brandVert2)" style="transform-origin:810.75px 174px;animation-delay:-0.70s;"/>
+      <rect class="mb mb-1" x="816" y="170" width="3.5" height="9" rx="1.75" fill="url(#brandVert2)" style="transform-origin:817.75px 174px;animation-delay:-0.84s;"/>
+    </g>
+    <text x="586" y="191" class="mono" font-size="8.5" fill="#7D849B">01:15 / 04:20</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="230" rx="16" stroke="rgba(100,8,246,0.25)" stroke-width="1"/>
+</svg>

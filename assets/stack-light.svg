@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" fill="none">
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8F9FC"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Section header -->
+  <text x="4" y="16" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#767E94">TECH STACK &amp; ENGINEERING FOCUS</text>
+  <text x="876" y="16" text-anchor="end" class="mono" font-size="10.5" fill="#767E94">EXTENSION → AI PIPELINE → INFRA</text>
+
+  <g>
+      <rect x="1" y="34" width="432" height="96" rx="14" fill="url(#sBg)" stroke="#E5E7F0" stroke-width="1"/>
+      <rect x="21" y="52" width="24" height="20" rx="6" fill="#A855F7" fill-opacity="0.11" stroke="#A855F7" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="33" y="65.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#A855F7">01</text>
+      <text x="55" y="66.5" class="sans" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#0F111A">Frontend &amp; Extensions</text>
+      <rect x="21" y="86" width="82" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="62" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">TypeScript</text>
+      <rect x="109.5" y="86" width="38" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="128.5" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Vue</text>
+      <rect x="154" y="86" width="50" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="179" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">React</text>
+      <rect x="210.5" y="86" width="38" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="229.5" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">WXT</text>
+      <rect x="255" y="86" width="69" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="289.5" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Tailwind</text>
+      <rect x="330.5" y="86" width="89" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="375" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Browser Ext</text>
+    </g>
+    <g>
+      <rect x="447" y="34" width="432" height="96" rx="14" fill="url(#sBg)" stroke="#E5E7F0" stroke-width="1"/>
+      <rect x="467" y="52" width="24" height="20" rx="6" fill="#6366F1" fill-opacity="0.11" stroke="#6366F1" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="479" y="65.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6366F1">02</text>
+      <text x="501" y="66.5" class="sans" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#0F111A">Backend &amp; Systems</text>
+      <rect x="467" y="86" width="44" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="489" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Java</text>
+      <rect x="517.5" y="86" width="89" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="562" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Spring Boot</text>
+      <rect x="613" y="86" width="63" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="644.5" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Node.js</text>
+      <rect x="682.5" y="86" width="44" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="704.5" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Rust</text>
+      <rect x="733" y="86" width="50" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="758" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Tauri</text>
+      <rect x="789.5" y="86" width="31" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="805" y="101.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Go</text>
+    </g>
+    <g>
+      <rect x="1" y="142" width="432" height="96" rx="14" fill="url(#sBg)" stroke="#E5E7F0" stroke-width="1"/>
+      <rect x="21" y="160" width="24" height="20" rx="6" fill="#EC4899" fill-opacity="0.11" stroke="#EC4899" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="33" y="173.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#EC4899">03</text>
+      <text x="55" y="174.5" class="sans" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#0F111A">AI Audio &amp; Media</text>
+      <rect x="21" y="194" width="57" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="49.5" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Python</text>
+      <rect x="84.5" y="194" width="101" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="135" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Whisper / ASR</text>
+      <rect x="192" y="194" width="82" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="233" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Neural TTS</text>
+      <rect x="280.5" y="194" width="57" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="309" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">FFmpeg</text>
+      <rect x="344" y="194" width="82" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="385" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">LLM Agents</text>
+    </g>
+    <g>
+      <rect x="447" y="142" width="432" height="96" rx="14" fill="url(#sBg)" stroke="#E5E7F0" stroke-width="1"/>
+      <rect x="467" y="160" width="24" height="20" rx="6" fill="#10B981" fill-opacity="0.11" stroke="#10B981" stroke-opacity="0.38" stroke-width="0.9"/>
+      <text x="479" y="173.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#10B981">04</text>
+      <text x="501" y="174.5" class="sans" font-size="14" font-weight="600" letter-spacing="-0.2" fill="#0F111A">Cloud &amp; Observability</text>
+      <rect x="467" y="194" width="101" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="517.5" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Cloudflare R2</text>
+      <rect x="574.5" y="194" width="57" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="603" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Docker</text>
+      <rect x="638" y="194" width="50" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="663" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">MySQL</text>
+      <rect x="694.5" y="194" width="63" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="726" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Grafana</text>
+      <rect x="764" y="194" width="82" height="24" rx="7" fill="#F3F4F9" stroke="#E2E5F0" stroke-width="1"/>
+      <text x="805" y="209.8" text-anchor="middle" class="sans" font-size="10.8" font-weight="500" fill="#2A2F42">Prometheus</text>
+    </g>
+</svg>
